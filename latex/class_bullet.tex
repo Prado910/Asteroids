@@ -1,0 +1,194 @@
+\doxysection{Bullet Class Reference}
+\hypertarget{class_bullet}{}\label{class_bullet}\index{Bullet@{Bullet}}
+
+
+Clase que representa una bala en el juego.  
+
+
+
+
+{\ttfamily \#include $<$Game\+Objects.\+h$>$}
+
+Inheritance diagram for Bullet\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{class_bullet}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_bullet_acd7befc0bc18907cc1d871d37bbdddeb}{Bullet}} ()
+\begin{DoxyCompactList}\small\item\em Constructor por defecto. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_bullet_ae0b6d8f23765868501572eb57d83370c}{Bullet}} (sf\+::\+Texture \&texture, float angle)
+\begin{DoxyCompactList}\small\item\em Constructor que inicializa la bala con una textura y un angulo. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_bullet_a18d8783b9b83298fd1f70b8bb5c1f06f}{update}} (float delta\+Time)
+\begin{DoxyCompactList}\small\item\em Actualiza el estado de la bala. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_bullet_aba6eb0fcc95f798f05cbae139d89662d}{move}} (float delta\+Time)
+\begin{DoxyCompactList}\small\item\em Mueve la bala en funcion de su velocidad y el tiempo transcurrido. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_bullet_a490ba16e7027eb8aaad41426b7e73650}{set\+Initial\+Position}} (sf\+::\+Vector2f pos)
+\begin{DoxyCompactList}\small\item\em Establece la posicion inicial de la bala. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{class_bullet_a1cb8dc953a97f71e926230f75ff219b0}{is\+Off\+Screen}} (sf\+::\+Render\+Window \&window)
+\begin{DoxyCompactList}\small\item\em Verifica si la bala esta fuera de la pantalla. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{class_bullet_a60b5f96745c1ed9077fee305ec1311e7}{is\+Collide}} (\mbox{\hyperlink{class_asteroid}{Asteroid}} \&asteroid)
+\begin{DoxyCompactList}\small\item\em Verifica si la bala colisiona con un asteroide. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{class_sprite}{Sprite}}}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_sprite_a12cba3ac1868418add3c4d95ce87e615}{Sprite}} ()
+\begin{DoxyCompactList}\small\item\em Constructor por defecto. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_sprite_a92061ae72c500fbc25955fbb97e60fc4}{Sprite}} (sf\+::\+Texture \&texture)
+\begin{DoxyCompactList}\small\item\em Constructor que inicializa el sprite con una textura. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_sprite_adf1e840c7fe51abacc8a8f80c9e63c81}{draw}} (sf\+::\+Render\+Window \&window)
+\begin{DoxyCompactList}\small\item\em Dibuja el sprite en la ventana especificada. \end{DoxyCompactList}\item 
+sf\+::\+Float\+Rect \mbox{\hyperlink{class_sprite_a5ed2f5887189c71d42accf37ad07506a}{get\+Global\+Bounds}} ()
+\begin{DoxyCompactList}\small\item\em Devuelve el area de colision del sprite. \end{DoxyCompactList}\item 
+sf\+::\+Image \mbox{\hyperlink{class_sprite_a2cb5fca50edfd05dd7a685107e282682}{get\+Image}} ()
+\begin{DoxyCompactList}\small\item\em Obtiene la imagen asociada al sprite. \end{DoxyCompactList}\item 
+sf\+::\+Sprite \mbox{\hyperlink{class_sprite_a9e47332996531c6df8b91fda368ebe60}{get\+Sprite}} ()
+\begin{DoxyCompactList}\small\item\em Obtiene el objeto sprite de SFML. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Additional Inherited Members}
+\doxysubsection*{Protected Attributes inherited from \mbox{\hyperlink{class_sprite}{Sprite}}}
+\begin{DoxyCompactItemize}
+\item 
+sf\+::\+Sprite {\bfseries sprite}
+\begin{DoxyCompactList}\small\item\em Objeto que se va a renderizar. \end{DoxyCompactList}\item 
+sf\+::\+Image {\bfseries image}
+\begin{DoxyCompactList}\small\item\em Imagen asociada al sprite. \end{DoxyCompactList}\item 
+float {\bfseries height}
+\begin{DoxyCompactList}\small\item\em Altura del sprite. \end{DoxyCompactList}\item 
+float {\bfseries width}
+\begin{DoxyCompactList}\small\item\em Anchura del sprite. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Clase que representa una bala en el juego. 
+
+La clase {\ttfamily \doxylink{class_bullet}{Bullet}} hereda de {\ttfamily \doxylink{class_sprite}{Sprite}} y define una bala que puede moverse en una direccion especifica y verificar colisiones con asteroides. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_bullet_acd7befc0bc18907cc1d871d37bbdddeb}\index{Bullet@{Bullet}!Bullet@{Bullet}}
+\index{Bullet@{Bullet}!Bullet@{Bullet}}
+\doxysubsubsection{\texorpdfstring{Bullet()}{Bullet()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{class_bullet_acd7befc0bc18907cc1d871d37bbdddeb} 
+Bullet\+::\+Bullet (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Constructor por defecto. 
+
+Inicializa un objeto {\ttfamily \doxylink{class_bullet}{Bullet}} vacio. \Hypertarget{class_bullet_ae0b6d8f23765868501572eb57d83370c}\index{Bullet@{Bullet}!Bullet@{Bullet}}
+\index{Bullet@{Bullet}!Bullet@{Bullet}}
+\doxysubsubsection{\texorpdfstring{Bullet()}{Bullet()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{class_bullet_ae0b6d8f23765868501572eb57d83370c} 
+Bullet\+::\+Bullet (\begin{DoxyParamCaption}\item[{sf\+::\+Texture \&}]{texture}{, }\item[{float}]{angle}{}\end{DoxyParamCaption})}
+
+
+
+Constructor que inicializa la bala con una textura y un angulo. 
+
+Este constructor establece la textura de la bala, su tamano y calcula las velocidades en los ejes X e Y basandose en el angulo de disparo.
+
+
+\begin{DoxyParams}{Parameters}
+{\em texture} & La textura a utilizar para la bala. \\
+\hline
+{\em angle} & El angulo de movimiento de la bala. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_bullet_a60b5f96745c1ed9077fee305ec1311e7}\index{Bullet@{Bullet}!isCollide@{isCollide}}
+\index{isCollide@{isCollide}!Bullet@{Bullet}}
+\doxysubsubsection{\texorpdfstring{isCollide()}{isCollide()}}
+{\footnotesize\ttfamily \label{class_bullet_a60b5f96745c1ed9077fee305ec1311e7} 
+bool Bullet\+::is\+Collide (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_asteroid}{Asteroid}} \&}]{asteroid}{}\end{DoxyParamCaption})}
+
+
+
+Verifica si la bala colisiona con un asteroide. 
+
+Esta funcion utiliza una colision de pixel perfecta para comprobar si el area de la bala intersecta con el area del asteroide.
+
+
+\begin{DoxyParams}{Parameters}
+{\em asteroid} & La instancia de asteroide con la que se verifica la colision. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+{\ttfamily true} si hay una colision, {\ttfamily false} en caso contrario. 
+\end{DoxyReturn}
+\Hypertarget{class_bullet_a1cb8dc953a97f71e926230f75ff219b0}\index{Bullet@{Bullet}!isOffScreen@{isOffScreen}}
+\index{isOffScreen@{isOffScreen}!Bullet@{Bullet}}
+\doxysubsubsection{\texorpdfstring{isOffScreen()}{isOffScreen()}}
+{\footnotesize\ttfamily \label{class_bullet_a1cb8dc953a97f71e926230f75ff219b0} 
+bool Bullet\+::is\+Off\+Screen (\begin{DoxyParamCaption}\item[{sf\+::\+Render\+Window \&}]{window}{}\end{DoxyParamCaption})}
+
+
+
+Verifica si la bala esta fuera de la pantalla. 
+
+Esta funcion verifica si la posicion de la bala se encuentra fuera de los limites visibles de la ventana.
+
+
+\begin{DoxyParams}{Parameters}
+{\em window} & La ventana donde se verifica la posicion. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+{\ttfamily true} si la bala esta fuera de la pantalla, {\ttfamily false} en caso contrario. 
+\end{DoxyReturn}
+\Hypertarget{class_bullet_aba6eb0fcc95f798f05cbae139d89662d}\index{Bullet@{Bullet}!move@{move}}
+\index{move@{move}!Bullet@{Bullet}}
+\doxysubsubsection{\texorpdfstring{move()}{move()}}
+{\footnotesize\ttfamily \label{class_bullet_aba6eb0fcc95f798f05cbae139d89662d} 
+void Bullet\+::move (\begin{DoxyParamCaption}\item[{float}]{delta\+Time}{}\end{DoxyParamCaption})}
+
+
+
+Mueve la bala en funcion de su velocidad y el tiempo transcurrido. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em delta\+Time} & El tiempo transcurrido desde la ultima actualizacion. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_bullet_a490ba16e7027eb8aaad41426b7e73650}\index{Bullet@{Bullet}!setInitialPosition@{setInitialPosition}}
+\index{setInitialPosition@{setInitialPosition}!Bullet@{Bullet}}
+\doxysubsubsection{\texorpdfstring{setInitialPosition()}{setInitialPosition()}}
+{\footnotesize\ttfamily \label{class_bullet_a490ba16e7027eb8aaad41426b7e73650} 
+void Bullet\+::set\+Initial\+Position (\begin{DoxyParamCaption}\item[{sf\+::\+Vector2f}]{pos}{}\end{DoxyParamCaption})}
+
+
+
+Establece la posicion inicial de la bala. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em pos} & La posicion inicial de la bala en formato de vector 2D. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_bullet_a18d8783b9b83298fd1f70b8bb5c1f06f}\index{Bullet@{Bullet}!update@{update}}
+\index{update@{update}!Bullet@{Bullet}}
+\doxysubsubsection{\texorpdfstring{update()}{update()}}
+{\footnotesize\ttfamily \label{class_bullet_a18d8783b9b83298fd1f70b8bb5c1f06f} 
+void Bullet\+::update (\begin{DoxyParamCaption}\item[{float}]{delta\+Time}{}\end{DoxyParamCaption})}
+
+
+
+Actualiza el estado de la bala. 
+
+Esta funcion mueve la bala en funcion del tiempo transcurrido.
+
+
+\begin{DoxyParams}{Parameters}
+{\em delta\+Time} & El tiempo transcurrido desde la ultima actualizacion. \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+Asteroids/headers/Game\+Objects.\+h\item 
+Asteroids/include/Game\+Objects.\+cpp\end{DoxyCompactItemize}

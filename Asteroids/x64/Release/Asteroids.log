@@ -1,0 +1,7 @@
+﻿  main.cpp
+C:\Users\usuario\Documents\Projects\Asteroids\Asteroids\main.cpp(90,21): warning C4244: 'inicializando': conversión de 'double' a 'float'; posible pérdida de datos
+  Generando código
+  Previous IPDB not found, fall back to full compilation.
+  All 80 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Generación de código finalizada
+  Asteroids.vcxproj -> C:\Users\usuario\Documents\Projects\Asteroids\x64\Release\Asteroids.exe

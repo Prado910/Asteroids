@@ -1,0 +1,11 @@
+﻿  GameObjects.cpp
+C:\Users\usuario\Documents\Projects\Asteroids\Asteroids\include\GameObjects.cpp(46,17): warning C4244: 'inicializando': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\usuario\Documents\Projects\Asteroids\Asteroids\include\GameObjects.cpp(77,22): warning C4244: '=': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\usuario\Documents\Projects\Asteroids\Asteroids\include\GameObjects.cpp(81,22): warning C4244: '=': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\usuario\Documents\Projects\Asteroids\Asteroids\include\GameObjects.cpp(84,22): warning C4244: '=': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\usuario\Documents\Projects\Asteroids\Asteroids\include\GameObjects.cpp(88,22): warning C4244: '=': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\usuario\Documents\Projects\Asteroids\Asteroids\include\GameObjects.cpp(106,32): warning C4244: 'argumento': conversión de 'float' a 'int'; posible pérdida de datos
+C:\Users\usuario\Documents\Projects\Asteroids\Asteroids\include\GameObjects.cpp(106,27): warning C4244: '=': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\usuario\Documents\Projects\Asteroids\Asteroids\include\GameObjects.cpp(110,32): warning C4244: 'argumento': conversión de 'float' a 'int'; posible pérdida de datos
+C:\Users\usuario\Documents\Projects\Asteroids\Asteroids\include\GameObjects.cpp(110,27): warning C4244: '=': conversión de 'int' a 'float'; posible pérdida de datos
+  Asteroids.vcxproj -> C:\Users\usuario\Documents\Projects\Asteroids\x64\Debug\Asteroids.exe

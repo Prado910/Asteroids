@@ -1,0 +1,216 @@
+\doxysection{Space\+Ship Class Reference}
+\hypertarget{class_space_ship}{}\label{class_space_ship}\index{SpaceShip@{SpaceShip}}
+
+
+Clase que representa una nave espacial en el juego.  
+
+
+
+
+{\ttfamily \#include $<$Game\+Objects.\+h$>$}
+
+Inheritance diagram for Space\+Ship\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{class_space_ship}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_space_ship_ae56e545157e761155089250245ad3455}{Space\+Ship}} ()
+\begin{DoxyCompactList}\small\item\em Constructor por defecto. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_space_ship_a5b3fd86aa4bfd150f0cb53cbab9d1258}{Space\+Ship}} (sf\+::\+Texture \&texture)
+\begin{DoxyCompactList}\small\item\em Constructor que inicializa la nave con una textura. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_space_ship_a1b4faa2ec450c614ad32ff3d36bf792e}{update}} (float delta\+Time, sf\+::\+Render\+Window \&window)
+\begin{DoxyCompactList}\small\item\em Actualiza el estado de la nave. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_space_ship_a63a039bcd2f46ef814df0e44e75bae1b}{move}} (float delta\+Time)
+\begin{DoxyCompactList}\small\item\em Mueve la nave en funcion de la entrada del teclado. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_space_ship_afb50ca13154336c25b3a8e6adc70cb17}{constrain\+To\+Window}} (sf\+::\+Render\+Window \&window)
+\begin{DoxyCompactList}\small\item\em Restringe la nave espacial dentro de los limites de la ventana. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_space_ship_a9f1d23c7710e9978c72be36a69101667}{rotate}} (sf\+::\+Render\+Window \&window)
+\begin{DoxyCompactList}\small\item\em Rota la nave en direccion al cursor del mouse. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{class_space_ship_a6015b702604a632175da716cc3d12305}{is\+Collide}} (\mbox{\hyperlink{class_asteroid}{Asteroid}} \&asteroid)
+\begin{DoxyCompactList}\small\item\em Verifica si la nave colisiona con un asteroide. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_space_ship_a34ba27140c5a7909eb94eafc6225bde4}{shoot}} (sf\+::\+Texture \&bullet\+Texture, vector$<$ \mbox{\hyperlink{class_bullet}{Bullet}} $>$ \&bullets)
+\begin{DoxyCompactList}\small\item\em Dispara una bala desde la nave. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{class_sprite}{Sprite}}}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_sprite_a12cba3ac1868418add3c4d95ce87e615}{Sprite}} ()
+\begin{DoxyCompactList}\small\item\em Constructor por defecto. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_sprite_a92061ae72c500fbc25955fbb97e60fc4}{Sprite}} (sf\+::\+Texture \&texture)
+\begin{DoxyCompactList}\small\item\em Constructor que inicializa el sprite con una textura. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_sprite_adf1e840c7fe51abacc8a8f80c9e63c81}{draw}} (sf\+::\+Render\+Window \&window)
+\begin{DoxyCompactList}\small\item\em Dibuja el sprite en la ventana especificada. \end{DoxyCompactList}\item 
+sf\+::\+Float\+Rect \mbox{\hyperlink{class_sprite_a5ed2f5887189c71d42accf37ad07506a}{get\+Global\+Bounds}} ()
+\begin{DoxyCompactList}\small\item\em Devuelve el area de colision del sprite. \end{DoxyCompactList}\item 
+sf\+::\+Image \mbox{\hyperlink{class_sprite_a2cb5fca50edfd05dd7a685107e282682}{get\+Image}} ()
+\begin{DoxyCompactList}\small\item\em Obtiene la imagen asociada al sprite. \end{DoxyCompactList}\item 
+sf\+::\+Sprite \mbox{\hyperlink{class_sprite_a9e47332996531c6df8b91fda368ebe60}{get\+Sprite}} ()
+\begin{DoxyCompactList}\small\item\em Obtiene el objeto sprite de SFML. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Additional Inherited Members}
+\doxysubsection*{Protected Attributes inherited from \mbox{\hyperlink{class_sprite}{Sprite}}}
+\begin{DoxyCompactItemize}
+\item 
+sf\+::\+Sprite {\bfseries sprite}
+\begin{DoxyCompactList}\small\item\em Objeto que se va a renderizar. \end{DoxyCompactList}\item 
+sf\+::\+Image {\bfseries image}
+\begin{DoxyCompactList}\small\item\em Imagen asociada al sprite. \end{DoxyCompactList}\item 
+float {\bfseries height}
+\begin{DoxyCompactList}\small\item\em Altura del sprite. \end{DoxyCompactList}\item 
+float {\bfseries width}
+\begin{DoxyCompactList}\small\item\em Anchura del sprite. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Clase que representa una nave espacial en el juego. 
+
+La clase {\ttfamily \doxylink{class_space_ship}{Space\+Ship}} hereda de {\ttfamily \doxylink{class_sprite}{Sprite}} y define el comportamiento de una nave espacial que puede moverse y disparar balas. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_space_ship_ae56e545157e761155089250245ad3455}\index{SpaceShip@{SpaceShip}!SpaceShip@{SpaceShip}}
+\index{SpaceShip@{SpaceShip}!SpaceShip@{SpaceShip}}
+\doxysubsubsection{\texorpdfstring{SpaceShip()}{SpaceShip()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{class_space_ship_ae56e545157e761155089250245ad3455} 
+Space\+Ship\+::\+Space\+Ship (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Constructor por defecto. 
+
+Inicializa un objeto {\ttfamily \doxylink{class_space_ship}{Space\+Ship}} vacio. \Hypertarget{class_space_ship_a5b3fd86aa4bfd150f0cb53cbab9d1258}\index{SpaceShip@{SpaceShip}!SpaceShip@{SpaceShip}}
+\index{SpaceShip@{SpaceShip}!SpaceShip@{SpaceShip}}
+\doxysubsubsection{\texorpdfstring{SpaceShip()}{SpaceShip()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{class_space_ship_a5b3fd86aa4bfd150f0cb53cbab9d1258} 
+Space\+Ship\+::\+Space\+Ship (\begin{DoxyParamCaption}\item[{sf\+::\+Texture \&}]{texture}{}\end{DoxyParamCaption})}
+
+
+
+Constructor que inicializa la nave con una textura. 
+
+Este constructor establece la textura de la nave, su posicion inicial y el punto de origen al centro del sprite.
+
+
+\begin{DoxyParams}{Parameters}
+{\em texture} & La textura a utilizar para la nave. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_space_ship_afb50ca13154336c25b3a8e6adc70cb17}\index{SpaceShip@{SpaceShip}!constrainToWindow@{constrainToWindow}}
+\index{constrainToWindow@{constrainToWindow}!SpaceShip@{SpaceShip}}
+\doxysubsubsection{\texorpdfstring{constrainToWindow()}{constrainToWindow()}}
+{\footnotesize\ttfamily \label{class_space_ship_afb50ca13154336c25b3a8e6adc70cb17} 
+void Space\+Ship\+::constrain\+To\+Window (\begin{DoxyParamCaption}\item[{sf\+::\+Render\+Window \&}]{window}{}\end{DoxyParamCaption})}
+
+
+
+Restringe la nave espacial dentro de los limites de la ventana. 
+
+Esta funcion asegura que la nave no se salga de los bordes de la ventana.
+
+
+\begin{DoxyParams}{Parameters}
+{\em window} & La ventana donde se encuentra la nave. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_space_ship_a6015b702604a632175da716cc3d12305}\index{SpaceShip@{SpaceShip}!isCollide@{isCollide}}
+\index{isCollide@{isCollide}!SpaceShip@{SpaceShip}}
+\doxysubsubsection{\texorpdfstring{isCollide()}{isCollide()}}
+{\footnotesize\ttfamily \label{class_space_ship_a6015b702604a632175da716cc3d12305} 
+bool Space\+Ship\+::is\+Collide (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_asteroid}{Asteroid}} \&}]{asteroid}{}\end{DoxyParamCaption})}
+
+
+
+Verifica si la nave colisiona con un asteroide. 
+
+Esta funcion utiliza una colision de pixel perfecta para comprobar si el area de la nave intersecta con el area del asteroide.
+
+
+\begin{DoxyParams}{Parameters}
+{\em asteroid} & La instancia de asteroide con la que se verifica la colision. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+{\ttfamily true} si hay una colision, {\ttfamily false} en caso contrario. 
+\end{DoxyReturn}
+\Hypertarget{class_space_ship_a63a039bcd2f46ef814df0e44e75bae1b}\index{SpaceShip@{SpaceShip}!move@{move}}
+\index{move@{move}!SpaceShip@{SpaceShip}}
+\doxysubsubsection{\texorpdfstring{move()}{move()}}
+{\footnotesize\ttfamily \label{class_space_ship_a63a039bcd2f46ef814df0e44e75bae1b} 
+void Space\+Ship\+::move (\begin{DoxyParamCaption}\item[{float}]{delta\+Time}{}\end{DoxyParamCaption})}
+
+
+
+Mueve la nave en funcion de la entrada del teclado. 
+
+Esta funcion permite que la nave se mueva en las direcciones especificadas por las teclas W, A, S y D.
+
+
+\begin{DoxyParams}{Parameters}
+{\em delta\+Time} & El tiempo transcurrido desde la ultima actualizacion. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_space_ship_a9f1d23c7710e9978c72be36a69101667}\index{SpaceShip@{SpaceShip}!rotate@{rotate}}
+\index{rotate@{rotate}!SpaceShip@{SpaceShip}}
+\doxysubsubsection{\texorpdfstring{rotate()}{rotate()}}
+{\footnotesize\ttfamily \label{class_space_ship_a9f1d23c7710e9978c72be36a69101667} 
+void Space\+Ship\+::rotate (\begin{DoxyParamCaption}\item[{sf\+::\+Render\+Window \&}]{window}{}\end{DoxyParamCaption})}
+
+
+
+Rota la nave en direccion al cursor del mouse. 
+
+Esta funcion calcula el angulo entre la posicion de la nave y la posicion del mouse, ajustando la rotacion de la nave para que apunte hacia el mouse.
+
+
+\begin{DoxyParams}{Parameters}
+{\em window} & La ventana donde se encuentra la nave. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_space_ship_a34ba27140c5a7909eb94eafc6225bde4}\index{SpaceShip@{SpaceShip}!shoot@{shoot}}
+\index{shoot@{shoot}!SpaceShip@{SpaceShip}}
+\doxysubsubsection{\texorpdfstring{shoot()}{shoot()}}
+{\footnotesize\ttfamily \label{class_space_ship_a34ba27140c5a7909eb94eafc6225bde4} 
+void Space\+Ship\+::shoot (\begin{DoxyParamCaption}\item[{sf\+::\+Texture \&}]{bullet\+Texture}{, }\item[{vector$<$ \mbox{\hyperlink{class_bullet}{Bullet}} $>$ \&}]{bullets}{}\end{DoxyParamCaption})}
+
+
+
+Dispara una bala desde la nave. 
+
+Esta funcion crea una nueva bala, establece su posicion inicial y la anade a la lista de balas en pantalla.
+
+
+\begin{DoxyParams}{Parameters}
+{\em bullet\+Texture} & La textura a utilizar para la bala. \\
+\hline
+{\em bullets} & Vector que contiene las balas activas en el juego. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_space_ship_a1b4faa2ec450c614ad32ff3d36bf792e}\index{SpaceShip@{SpaceShip}!update@{update}}
+\index{update@{update}!SpaceShip@{SpaceShip}}
+\doxysubsubsection{\texorpdfstring{update()}{update()}}
+{\footnotesize\ttfamily \label{class_space_ship_a1b4faa2ec450c614ad32ff3d36bf792e} 
+void Space\+Ship\+::update (\begin{DoxyParamCaption}\item[{float}]{delta\+Time}{, }\item[{sf\+::\+Render\+Window \&}]{window}{}\end{DoxyParamCaption})}
+
+
+
+Actualiza el estado de la nave. 
+
+Esta funcion mueve y rota la nave en funcion del tiempo transcurrido.
+
+
+\begin{DoxyParams}{Parameters}
+{\em delta\+Time} & El tiempo transcurrido desde la ultima actualizacion. \\
+\hline
+{\em window} & La ventana donde se encuentra la nave. \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+Asteroids/headers/Game\+Objects.\+h\item 
+Asteroids/include/Game\+Objects.\+cpp\end{DoxyCompactItemize}

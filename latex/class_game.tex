@@ -1,0 +1,167 @@
+\doxysection{Game Class Reference}
+\hypertarget{class_game}{}\label{class_game}\index{Game@{Game}}
+
+
+Clase principal que representa el juego.  
+
+
+
+
+{\ttfamily \#include $<$Game.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_game_ad59df6562a58a614fda24622d3715b65}{Game}} ()
+\begin{DoxyCompactList}\small\item\em Constructor de la clase \doxylink{class_game}{Game}. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_game_a1ab78f5ed0d5ea879157357cf2fb2afa}{run}} ()
+\begin{DoxyCompactList}\small\item\em Inicia el buvle principal del juego. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_game_a79f698dda206dd7a9bed28b3f88bdc38}{process\+Events}} ()
+\begin{DoxyCompactList}\small\item\em Procesa los eventos de entrada del usuario. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_game_a419466336fad97182f5051e11f541636}{update}} (float delta\+Time)
+\begin{DoxyCompactList}\small\item\em Actualiza el estado del juego. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_game_aa3d8db1cc134b916b28384bfdbfb0e6f}{handle\+Asteroid\+Spawning}} (float delta\+Time)
+\begin{DoxyCompactList}\small\item\em Maneja la aparicion de asteroides. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_game_a62d4cac137fef4012037754a878c728d}{update\+Asteroids}} (float delta\+Time)
+\begin{DoxyCompactList}\small\item\em Actualiza la posicion de los asteroides. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_game_adb03f8baf99e1b2eac26c492e8079564}{update\+Bullets}} (float delta\+Time)
+\begin{DoxyCompactList}\small\item\em Actualiza la posicion de las balas. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_game_a15ddd769261d923827a3cdf41499c843}{render}} ()
+\begin{DoxyCompactList}\small\item\em Renderiza el contenido en la ventana del juego. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_game_ab772afca28fd0321db96a944bda56cf9}{add\+Asteroid}} ()
+\begin{DoxyCompactList}\small\item\em Anade un asteroide a la lista de asteroides del juego. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Clase principal que representa el juego. 
+
+La clase {\ttfamily \doxylink{class_game}{Game}} maneja la creacion de la ventana del juego, la gestion de eventos, el ciclo de actualizacion y renderizado, asi como la logica de juego que incluye el fondo, la nave, los asteroides y las balas. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_game_ad59df6562a58a614fda24622d3715b65}\index{Game@{Game}!Game@{Game}}
+\index{Game@{Game}!Game@{Game}}
+\doxysubsubsection{\texorpdfstring{Game()}{Game()}}
+{\footnotesize\ttfamily \label{class_game_ad59df6562a58a614fda24622d3715b65} 
+Game\+::\+Game (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Constructor de la clase \doxylink{class_game}{Game}. 
+
+Este constructor inicializa la ventana del juego en modo de pantalla completa, carga las texturas necesarias, y establece la posicion inicial de los objetos. 
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_game_ab772afca28fd0321db96a944bda56cf9}\index{Game@{Game}!addAsteroid@{addAsteroid}}
+\index{addAsteroid@{addAsteroid}!Game@{Game}}
+\doxysubsubsection{\texorpdfstring{addAsteroid()}{addAsteroid()}}
+{\footnotesize\ttfamily \label{class_game_ab772afca28fd0321db96a944bda56cf9} 
+void Game\+::add\+Asteroid (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Anade un asteroide a la lista de asteroides del juego. 
+
+Este metodo crea un nuevo asteroide utilizando la textura precargada y lo anade al vector de asteroides. \Hypertarget{class_game_aa3d8db1cc134b916b28384bfdbfb0e6f}\index{Game@{Game}!handleAsteroidSpawning@{handleAsteroidSpawning}}
+\index{handleAsteroidSpawning@{handleAsteroidSpawning}!Game@{Game}}
+\doxysubsubsection{\texorpdfstring{handleAsteroidSpawning()}{handleAsteroidSpawning()}}
+{\footnotesize\ttfamily \label{class_game_aa3d8db1cc134b916b28384bfdbfb0e6f} 
+void Game\+::handle\+Asteroid\+Spawning (\begin{DoxyParamCaption}\item[{float}]{delta\+Time}{}\end{DoxyParamCaption})}
+
+
+
+Maneja la aparicion de asteroides. 
+
+Este metodo controla el temporizador de aparicion de asteroides y anade un nuevo asteroide si se ha alcanzado el intervalo de tiempo.
+
+
+\begin{DoxyParams}{Parameters}
+{\em delta\+Time} & El tiempo transcurrido desde la ultima actualizacion. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_game_a79f698dda206dd7a9bed28b3f88bdc38}\index{Game@{Game}!processEvents@{processEvents}}
+\index{processEvents@{processEvents}!Game@{Game}}
+\doxysubsubsection{\texorpdfstring{processEvents()}{processEvents()}}
+{\footnotesize\ttfamily \label{class_game_a79f698dda206dd7a9bed28b3f88bdc38} 
+void Game\+::process\+Events (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Procesa los eventos de entrada del usuario. 
+
+Este metodo maneja eventos como el cierre de la ventana y la presion de teclas, incluyendo el disparo de balas al hacer clic con el boton izquierdo del raton. \Hypertarget{class_game_a15ddd769261d923827a3cdf41499c843}\index{Game@{Game}!render@{render}}
+\index{render@{render}!Game@{Game}}
+\doxysubsubsection{\texorpdfstring{render()}{render()}}
+{\footnotesize\ttfamily \label{class_game_a15ddd769261d923827a3cdf41499c843} 
+void Game\+::render (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Renderiza el contenido en la ventana del juego. 
+
+Este metodo limpia la ventana y dibuja todos los objetos del juego, incluyendo el fondo, la nave, los asteroides y las balas. \Hypertarget{class_game_a1ab78f5ed0d5ea879157357cf2fb2afa}\index{Game@{Game}!run@{run}}
+\index{run@{run}!Game@{Game}}
+\doxysubsubsection{\texorpdfstring{run()}{run()}}
+{\footnotesize\ttfamily \label{class_game_a1ab78f5ed0d5ea879157357cf2fb2afa} 
+void Game\+::run (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Inicia el buvle principal del juego. 
+
+Este metodo contiene el bucle principal del juego que procesa eventos, actualiza la logica del juego y renderiza el contenido en pantalla. \Hypertarget{class_game_a419466336fad97182f5051e11f541636}\index{Game@{Game}!update@{update}}
+\index{update@{update}!Game@{Game}}
+\doxysubsubsection{\texorpdfstring{update()}{update()}}
+{\footnotesize\ttfamily \label{class_game_a419466336fad97182f5051e11f541636} 
+void Game\+::update (\begin{DoxyParamCaption}\item[{float}]{delta\+Time}{}\end{DoxyParamCaption})}
+
+
+
+Actualiza el estado del juego. 
+
+Este metodo actualiza la logica del juego, maneja la aparicion de asteroides, y actualiza las posiciones de la nave, asteroides y balas.
+
+
+\begin{DoxyParams}{Parameters}
+{\em delta\+Time} & El tiempo transcurrido desde la ultima actualizacion. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_game_a62d4cac137fef4012037754a878c728d}\index{Game@{Game}!updateAsteroids@{updateAsteroids}}
+\index{updateAsteroids@{updateAsteroids}!Game@{Game}}
+\doxysubsubsection{\texorpdfstring{updateAsteroids()}{updateAsteroids()}}
+{\footnotesize\ttfamily \label{class_game_a62d4cac137fef4012037754a878c728d} 
+void Game\+::update\+Asteroids (\begin{DoxyParamCaption}\item[{float}]{delta\+Time}{}\end{DoxyParamCaption})}
+
+
+
+Actualiza la posicion de los asteroides. 
+
+Este metodo actualiza la logica y el estado de los asteroides, eliminando aquellos que han salido de la pantalla o que han colisionado con el jugador.
+
+
+\begin{DoxyParams}{Parameters}
+{\em delta\+Time} & El tiempo transcurrido desde la ultima actualizacion. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_game_adb03f8baf99e1b2eac26c492e8079564}\index{Game@{Game}!updateBullets@{updateBullets}}
+\index{updateBullets@{updateBullets}!Game@{Game}}
+\doxysubsubsection{\texorpdfstring{updateBullets()}{updateBullets()}}
+{\footnotesize\ttfamily \label{class_game_adb03f8baf99e1b2eac26c492e8079564} 
+void Game\+::update\+Bullets (\begin{DoxyParamCaption}\item[{float}]{delta\+Time}{}\end{DoxyParamCaption})}
+
+
+
+Actualiza la posicion de las balas. 
+
+Este metodo actualiza la logica y el estado de las balas, eliminando aquellas que han salido de la pantalla o que han colisionado con asteroides.
+
+
+\begin{DoxyParams}{Parameters}
+{\em delta\+Time} & El tiempo transcurrido desde la ultima actualizacion. \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+Asteroids/headers/Game.\+h\item 
+Asteroids/include/Game.\+cpp\end{DoxyCompactItemize}

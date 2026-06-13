@@ -1,0 +1,55 @@
+\doxysection{Game.\+h}
+\hypertarget{_game_8h_source}{}\label{_game_8h_source}\index{Asteroids/headers/Game.h@{Asteroids/headers/Game.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#include\ <SFML/Graphics.hpp>}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ <SFML/Audio.hpp>}}
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ "{}GameObjects.h"{}}}
+\DoxyCodeLine{00005\ }
+\DoxyCodeLine{00014\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_game}{Game}}\ \{}
+\DoxyCodeLine{00015\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00016\ \ \ \ \ sf::RenderWindow\ window;\ }
+\DoxyCodeLine{00017\ \ \ \ \ sf::Clock\ clock;\ }
+\DoxyCodeLine{00018\ \ \ \ \ sf::Music\ music;\ }
+\DoxyCodeLine{00019\ }
+\DoxyCodeLine{00020\ \ \ \ \ \textcolor{comment}{//\ Texturas\ precargadas}}
+\DoxyCodeLine{00021\ \ \ \ \ sf::Texture\ backgroundTexture;\ }
+\DoxyCodeLine{00022\ \ \ \ \ sf::Texture\ spaceshipTexture;\ }
+\DoxyCodeLine{00023\ \ \ \ \ sf::Texture\ bulletTexture;\ }
+\DoxyCodeLine{00024\ \ \ \ \ sf::Texture\ asteroidTexture;\ }
+\DoxyCodeLine{00025\ }
+\DoxyCodeLine{00026\ \ \ \ \ \textcolor{comment}{//\ Objetos}}
+\DoxyCodeLine{00027\ \ \ \ \ \mbox{\hyperlink{class_background}{Background}}\ background;\ }
+\DoxyCodeLine{00028\ \ \ \ \ \mbox{\hyperlink{class_space_ship}{SpaceShip}}\ player;\ }
+\DoxyCodeLine{00029\ \ \ \ \ vector<Asteroid>\ asteroids;\ }
+\DoxyCodeLine{00030\ \ \ \ \ vector<Bullet>\ bullets;\ }
+\DoxyCodeLine{00031\ }
+\DoxyCodeLine{00032\ \ \ \ \ \textcolor{keywordtype}{float}\ spawnTimer;\ }
+\DoxyCodeLine{00033\ \ \ \ \ \textcolor{keywordtype}{float}\ spawnInterval;\ }
+\DoxyCodeLine{00034\ }
+\DoxyCodeLine{00042\ \ \ \ \ \textcolor{keywordtype}{void}\ loadMusic();}
+\DoxyCodeLine{00043\ }
+\DoxyCodeLine{00051\ \ \ \ \ \textcolor{keywordtype}{void}\ loadTextures();}
+\DoxyCodeLine{00052\ }
+\DoxyCodeLine{00053\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00060\ \ \ \ \ \mbox{\hyperlink{class_game_ad59df6562a58a614fda24622d3715b65}{Game}}();}
+\DoxyCodeLine{00061\ }
+\DoxyCodeLine{00068\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_game_a1ab78f5ed0d5ea879157357cf2fb2afa}{run}}();}
+\DoxyCodeLine{00069\ }
+\DoxyCodeLine{00076\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_game_a79f698dda206dd7a9bed28b3f88bdc38}{processEvents}}();}
+\DoxyCodeLine{00077\ }
+\DoxyCodeLine{00086\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_game_a419466336fad97182f5051e11f541636}{update}}(\textcolor{keywordtype}{float}\ deltaTime);}
+\DoxyCodeLine{00087\ }
+\DoxyCodeLine{00096\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_game_aa3d8db1cc134b916b28384bfdbfb0e6f}{handleAsteroidSpawning}}(\textcolor{keywordtype}{float}\ deltaTime);}
+\DoxyCodeLine{00097\ }
+\DoxyCodeLine{00106\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_game_a62d4cac137fef4012037754a878c728d}{updateAsteroids}}(\textcolor{keywordtype}{float}\ deltaTime);}
+\DoxyCodeLine{00107\ }
+\DoxyCodeLine{00116\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_game_adb03f8baf99e1b2eac26c492e8079564}{updateBullets}}(\textcolor{keywordtype}{float}\ deltaTime);}
+\DoxyCodeLine{00117\ }
+\DoxyCodeLine{00124\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_game_a15ddd769261d923827a3cdf41499c843}{render}}();}
+\DoxyCodeLine{00125\ }
+\DoxyCodeLine{00132\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_game_ab772afca28fd0321db96a944bda56cf9}{addAsteroid}}();}
+\DoxyCodeLine{00133\ \};}
+
+\end{DoxyCode}

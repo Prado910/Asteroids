@@ -1,0 +1,149 @@
+\doxysection{Sprite Class Reference}
+\hypertarget{class_sprite}{}\label{class_sprite}\index{Sprite@{Sprite}}
+
+
+Clase que representa un sprite.  
+
+
+
+
+{\ttfamily \#include $<$Game\+Objects.\+h$>$}
+
+Inheritance diagram for Sprite\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{class_sprite}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_sprite_a12cba3ac1868418add3c4d95ce87e615}{Sprite}} ()
+\begin{DoxyCompactList}\small\item\em Constructor por defecto. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_sprite_a92061ae72c500fbc25955fbb97e60fc4}{Sprite}} (sf\+::\+Texture \&texture)
+\begin{DoxyCompactList}\small\item\em Constructor que inicializa el sprite con una textura. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_sprite_adf1e840c7fe51abacc8a8f80c9e63c81}{draw}} (sf\+::\+Render\+Window \&window)
+\begin{DoxyCompactList}\small\item\em Dibuja el sprite en la ventana especificada. \end{DoxyCompactList}\item 
+sf\+::\+Float\+Rect \mbox{\hyperlink{class_sprite_a5ed2f5887189c71d42accf37ad07506a}{get\+Global\+Bounds}} ()
+\begin{DoxyCompactList}\small\item\em Devuelve el area de colision del sprite. \end{DoxyCompactList}\item 
+sf\+::\+Image \mbox{\hyperlink{class_sprite_a2cb5fca50edfd05dd7a685107e282682}{get\+Image}} ()
+\begin{DoxyCompactList}\small\item\em Obtiene la imagen asociada al sprite. \end{DoxyCompactList}\item 
+sf\+::\+Sprite \mbox{\hyperlink{class_sprite_a9e47332996531c6df8b91fda368ebe60}{get\+Sprite}} ()
+\begin{DoxyCompactList}\small\item\em Obtiene el objeto sprite de SFML. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Protected Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_sprite_a83fa2c5e0c6b6ae27a7a4c6a668934a4}\label{class_sprite_a83fa2c5e0c6b6ae27a7a4c6a668934a4} 
+sf\+::\+Sprite {\bfseries sprite}
+\begin{DoxyCompactList}\small\item\em Objeto que se va a renderizar. \end{DoxyCompactList}\item 
+\Hypertarget{class_sprite_a63c3fccaf561badf6c9bcb5747d36887}\label{class_sprite_a63c3fccaf561badf6c9bcb5747d36887} 
+sf\+::\+Image {\bfseries image}
+\begin{DoxyCompactList}\small\item\em Imagen asociada al sprite. \end{DoxyCompactList}\item 
+\Hypertarget{class_sprite_ad0788e579221e1a41c10062f326bebbe}\label{class_sprite_ad0788e579221e1a41c10062f326bebbe} 
+float {\bfseries height}
+\begin{DoxyCompactList}\small\item\em Altura del sprite. \end{DoxyCompactList}\item 
+\Hypertarget{class_sprite_a0558ea86fd43a477144ce505fc69ebd0}\label{class_sprite_a0558ea86fd43a477144ce505fc69ebd0} 
+float {\bfseries width}
+\begin{DoxyCompactList}\small\item\em Anchura del sprite. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Clase que representa un sprite. 
+
+La clase {\ttfamily \doxylink{class_sprite}{Sprite}} encapsula un objeto {\ttfamily sf\+::\+Sprite} y su imagen correspondiente ({\ttfamily sf\+::\+Image}), permitiendo su renderizacion en una ventana de SFML y acceso a sus propiedades, como dimensiones y area de colision. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_sprite_a12cba3ac1868418add3c4d95ce87e615}\index{Sprite@{Sprite}!Sprite@{Sprite}}
+\index{Sprite@{Sprite}!Sprite@{Sprite}}
+\doxysubsubsection{\texorpdfstring{Sprite()}{Sprite()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{class_sprite_a12cba3ac1868418add3c4d95ce87e615} 
+Sprite\+::\+Sprite (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Constructor por defecto. 
+
+Inicializa un objeto {\ttfamily \doxylink{class_sprite}{Sprite}} vacio. Este constructor debe ser seguido por la asignacion de una textura antes de que el sprite se pueda renderizar. \Hypertarget{class_sprite_a92061ae72c500fbc25955fbb97e60fc4}\index{Sprite@{Sprite}!Sprite@{Sprite}}
+\index{Sprite@{Sprite}!Sprite@{Sprite}}
+\doxysubsubsection{\texorpdfstring{Sprite()}{Sprite()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{class_sprite_a92061ae72c500fbc25955fbb97e60fc4} 
+Sprite\+::\+Sprite (\begin{DoxyParamCaption}\item[{sf\+::\+Texture \&}]{texture}{}\end{DoxyParamCaption})}
+
+
+
+Constructor que inicializa el sprite con una textura. 
+
+Este constructor establece la textura del sprite y copia la imagen asociada, asi como obtiene las dimensiones del sprite.
+
+
+\begin{DoxyParams}{Parameters}
+{\em texture} & La textura a utilizar para el sprite. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_sprite_adf1e840c7fe51abacc8a8f80c9e63c81}\index{Sprite@{Sprite}!draw@{draw}}
+\index{draw@{draw}!Sprite@{Sprite}}
+\doxysubsubsection{\texorpdfstring{draw()}{draw()}}
+{\footnotesize\ttfamily \label{class_sprite_adf1e840c7fe51abacc8a8f80c9e63c81} 
+void Sprite\+::draw (\begin{DoxyParamCaption}\item[{sf\+::\+Render\+Window \&}]{window}{}\end{DoxyParamCaption})}
+
+
+
+Dibuja el sprite en la ventana especificada. 
+
+Esta funcion renderiza el sprite en la ventana proporcionada.
+
+
+\begin{DoxyParams}{Parameters}
+{\em window} & La ventana de donde se dibuja el sprite. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_sprite_a5ed2f5887189c71d42accf37ad07506a}\index{Sprite@{Sprite}!getGlobalBounds@{getGlobalBounds}}
+\index{getGlobalBounds@{getGlobalBounds}!Sprite@{Sprite}}
+\doxysubsubsection{\texorpdfstring{getGlobalBounds()}{getGlobalBounds()}}
+{\footnotesize\ttfamily \label{class_sprite_a5ed2f5887189c71d42accf37ad07506a} 
+sf\+::\+Float\+Rect Sprite\+::get\+Global\+Bounds (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Devuelve el area de colision del sprite. 
+
+Esta funcion devuelve un rectangulo que representa el area de colision del sprite.
+
+\begin{DoxyReturn}{Returns}
+Un objeto {\ttfamily sf\+::\+Float\+Rect} que contiene el area de colision del sprite. 
+\end{DoxyReturn}
+\Hypertarget{class_sprite_a2cb5fca50edfd05dd7a685107e282682}\index{Sprite@{Sprite}!getImage@{getImage}}
+\index{getImage@{getImage}!Sprite@{Sprite}}
+\doxysubsubsection{\texorpdfstring{getImage()}{getImage()}}
+{\footnotesize\ttfamily \label{class_sprite_a2cb5fca50edfd05dd7a685107e282682} 
+sf\+::\+Image Sprite\+::get\+Image (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Obtiene la imagen asociada al sprite. 
+
+\begin{DoxyReturn}{Returns}
+La imagen asociada al sprite como un objeto {\ttfamily sf\+::\+Image}. 
+\end{DoxyReturn}
+\Hypertarget{class_sprite_a9e47332996531c6df8b91fda368ebe60}\index{Sprite@{Sprite}!getSprite@{getSprite}}
+\index{getSprite@{getSprite}!Sprite@{Sprite}}
+\doxysubsubsection{\texorpdfstring{getSprite()}{getSprite()}}
+{\footnotesize\ttfamily \label{class_sprite_a9e47332996531c6df8b91fda368ebe60} 
+sf\+::\+Sprite Sprite\+::get\+Sprite (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Obtiene el objeto sprite de SFML. 
+
+\begin{DoxyReturn}{Returns}
+El objeto {\ttfamily sf\+::\+Sprite} que representa el sprite. 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+Asteroids/headers/Game\+Objects.\+h\item 
+Asteroids/include/Game\+Objects.\+cpp\end{DoxyCompactItemize}

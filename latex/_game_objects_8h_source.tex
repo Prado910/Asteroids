@@ -1,0 +1,120 @@
+\doxysection{Game\+Objects.\+h}
+\hypertarget{_game_objects_8h_source}{}\label{_game_objects_8h_source}\index{Asteroids/headers/GameObjects.h@{Asteroids/headers/GameObjects.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#include\ <SFML/Graphics.hpp>}}
+\DoxyCodeLine{00003\ \textcolor{keyword}{using\ namespace\ }std;}
+\DoxyCodeLine{00004\ }
+\DoxyCodeLine{00013\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_sprite}{Sprite}}\ \{}
+\DoxyCodeLine{00014\ \textcolor{keyword}{protected}:}
+\DoxyCodeLine{00015\ \ \ \ \ sf::Sprite\ \mbox{\hyperlink{class_sprite_a83fa2c5e0c6b6ae27a7a4c6a668934a4}{sprite}};\ \ }
+\DoxyCodeLine{00016\ \ \ \ \ sf::Image\ \mbox{\hyperlink{class_sprite_a63c3fccaf561badf6c9bcb5747d36887}{image}};\ \ \ \ }
+\DoxyCodeLine{00017\ \ \ \ \ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{class_sprite_ad0788e579221e1a41c10062f326bebbe}{height}};\ \ \ \ \ \ \ }
+\DoxyCodeLine{00018\ \ \ \ \ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{class_sprite_a0558ea86fd43a477144ce505fc69ebd0}{width}};\ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00019\ }
+\DoxyCodeLine{00020\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00028\ \ \ \ \ \mbox{\hyperlink{class_sprite_a12cba3ac1868418add3c4d95ce87e615}{Sprite}}();}
+\DoxyCodeLine{00029\ }
+\DoxyCodeLine{00038\ \ \ \ \ \mbox{\hyperlink{class_sprite_a12cba3ac1868418add3c4d95ce87e615}{Sprite}}(sf::Texture\&\ texture);}
+\DoxyCodeLine{00039\ }
+\DoxyCodeLine{00047\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_sprite_adf1e840c7fe51abacc8a8f80c9e63c81}{draw}}(sf::RenderWindow\&\ window);}
+\DoxyCodeLine{00048\ }
+\DoxyCodeLine{00057\ \ \ \ \ sf::FloatRect\ \mbox{\hyperlink{class_sprite_a5ed2f5887189c71d42accf37ad07506a}{getGlobalBounds}}();}
+\DoxyCodeLine{00058\ }
+\DoxyCodeLine{00064\ \ \ \ \ sf::Image\ \mbox{\hyperlink{class_sprite_a2cb5fca50edfd05dd7a685107e282682}{getImage}}();}
+\DoxyCodeLine{00065\ }
+\DoxyCodeLine{00071\ \ \ \ \ sf::Sprite\ \mbox{\hyperlink{class_sprite_a9e47332996531c6df8b91fda368ebe60}{getSprite}}();}
+\DoxyCodeLine{00072\ \};}
+\DoxyCodeLine{00073\ }
+\DoxyCodeLine{00074\ }
+\DoxyCodeLine{00083\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_asteroid}{Asteroid}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{class_sprite}{Sprite}}\ \{}
+\DoxyCodeLine{00084\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00085\ \ \ \ \ \textcolor{keywordtype}{float}\ speedX;\ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00086\ \ \ \ \ \textcolor{keywordtype}{float}\ speedY;\ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00087\ \ \ \ \ \textcolor{keywordtype}{float}\ angle;\ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00088\ \ \ \ \ \textcolor{keywordtype}{float}\ rotationSpeed;\ \ \ \ }
+\DoxyCodeLine{00089\ \ \ \ \ \textcolor{keywordtype}{float}\ initialX;\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00090\ \ \ \ \ \textcolor{keywordtype}{float}\ initialY;\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00091\ \ \ \ \ \textcolor{keywordtype}{float}\ health;\ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00092\ }
+\DoxyCodeLine{00103\ \ \ \ \ \textcolor{keywordtype}{void}\ setInitialPosition(sf::RenderWindow\&\ window);}
+\DoxyCodeLine{00104\ }
+\DoxyCodeLine{00111\ \ \ \ \ \textcolor{keywordtype}{void}\ setSpeed();}
+\DoxyCodeLine{00112\ }
+\DoxyCodeLine{00113\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00119\ \ \ \ \ \mbox{\hyperlink{class_asteroid_a603c2eb87a4ed26c5b3fb06e953d611c}{Asteroid}}();}
+\DoxyCodeLine{00120\ }
+\DoxyCodeLine{00131\ \ \ \ \ \mbox{\hyperlink{class_asteroid_a603c2eb87a4ed26c5b3fb06e953d611c}{Asteroid}}(sf::Texture\&\ texture,\ sf::RenderWindow\&\ window);}
+\DoxyCodeLine{00132\ }
+\DoxyCodeLine{00141\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_asteroid_aca992222347917e093979e5fb6c99257}{update}}(\textcolor{keywordtype}{float}\ deltaTime,\ sf::RenderWindow\&\ window);}
+\DoxyCodeLine{00142\ }
+\DoxyCodeLine{00148\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_asteroid_ad02a8d4cc3f06d7567d0f8eeb6271905}{move}}(\textcolor{keywordtype}{float}\ deltaTime);}
+\DoxyCodeLine{00149\ }
+\DoxyCodeLine{00153\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_asteroid_a0b45faa634280524c6fefff0861c2a16}{rotate}}();}
+\DoxyCodeLine{00154\ }
+\DoxyCodeLine{00164\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{class_asteroid_a897cb14bb39a05a855fd9292625b29b9}{isOffScreen}}(sf::RenderWindow\&\ window);}
+\DoxyCodeLine{00165\ }
+\DoxyCodeLine{00169\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_asteroid_a9fa6134b278b757a5fcd94524dd6db5d}{reduceHealth}}();}
+\DoxyCodeLine{00170\ }
+\DoxyCodeLine{00176\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{class_asteroid_a7ed3878b6c1fc19fd3240f44e4d59d0f}{isDestroyed}}();}
+\DoxyCodeLine{00177\ \};}
+\DoxyCodeLine{00178\ }
+\DoxyCodeLine{00179\ }
+\DoxyCodeLine{00187\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_bullet}{Bullet}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{class_sprite}{Sprite}}\ \{}
+\DoxyCodeLine{00188\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00189\ \ \ \ \ \textcolor{keywordtype}{float}\ speed;\ \ \ \ }
+\DoxyCodeLine{00190\ \ \ \ \ \textcolor{keywordtype}{float}\ speedX;\ \ \ }
+\DoxyCodeLine{00191\ \ \ \ \ \textcolor{keywordtype}{float}\ speedY;\ \ \ }
+\DoxyCodeLine{00192\ \ \ \ \ \textcolor{keywordtype}{float}\ angle;\ \ \ \ }
+\DoxyCodeLine{00193\ }
+\DoxyCodeLine{00194\ }
+\DoxyCodeLine{00195\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00201\ \ \ \ \ \mbox{\hyperlink{class_bullet_acd7befc0bc18907cc1d871d37bbdddeb}{Bullet}}();}
+\DoxyCodeLine{00202\ }
+\DoxyCodeLine{00212\ \ \ \ \ \mbox{\hyperlink{class_bullet_acd7befc0bc18907cc1d871d37bbdddeb}{Bullet}}(sf::Texture\&\ texture,\ \textcolor{keywordtype}{float}\ angle);}
+\DoxyCodeLine{00213\ }
+\DoxyCodeLine{00221\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_bullet_a18d8783b9b83298fd1f70b8bb5c1f06f}{update}}(\textcolor{keywordtype}{float}\ deltaTime);}
+\DoxyCodeLine{00222\ }
+\DoxyCodeLine{00228\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_bullet_aba6eb0fcc95f798f05cbae139d89662d}{move}}(\textcolor{keywordtype}{float}\ deltaTime);}
+\DoxyCodeLine{00229\ }
+\DoxyCodeLine{00235\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_bullet_a490ba16e7027eb8aaad41426b7e73650}{setInitialPosition}}(sf::Vector2f\ pos);}
+\DoxyCodeLine{00236\ }
+\DoxyCodeLine{00246\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{class_bullet_a1cb8dc953a97f71e926230f75ff219b0}{isOffScreen}}(sf::RenderWindow\&\ window);}
+\DoxyCodeLine{00247\ }
+\DoxyCodeLine{00257\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{class_bullet_a60b5f96745c1ed9077fee305ec1311e7}{isCollide}}(\mbox{\hyperlink{class_asteroid}{Asteroid}}\&\ asteroid);}
+\DoxyCodeLine{00258\ \};}
+\DoxyCodeLine{00259\ }
+\DoxyCodeLine{00260\ }
+\DoxyCodeLine{00268\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_space_ship}{SpaceShip}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{class_sprite}{Sprite}}\ \{}
+\DoxyCodeLine{00269\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00270\ \ \ \ \ \textcolor{keywordtype}{float}\ speed;\ \ }
+\DoxyCodeLine{00271\ \ \ \ \ \textcolor{keywordtype}{float}\ angle;\ \ }
+\DoxyCodeLine{00272\ }
+\DoxyCodeLine{00273\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00279\ \ \ \ \ \mbox{\hyperlink{class_space_ship_ae56e545157e761155089250245ad3455}{SpaceShip}}();}
+\DoxyCodeLine{00280\ }
+\DoxyCodeLine{00289\ \ \ \ \ \mbox{\hyperlink{class_space_ship_ae56e545157e761155089250245ad3455}{SpaceShip}}(sf::Texture\&\ texture);}
+\DoxyCodeLine{00290\ }
+\DoxyCodeLine{00299\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_space_ship_a1b4faa2ec450c614ad32ff3d36bf792e}{update}}(\textcolor{keywordtype}{float}\ deltaTime,\ sf::RenderWindow\&\ window);}
+\DoxyCodeLine{00300\ }
+\DoxyCodeLine{00309\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_space_ship_a63a039bcd2f46ef814df0e44e75bae1b}{move}}(\textcolor{keywordtype}{float}\ deltaTime);}
+\DoxyCodeLine{00310\ }
+\DoxyCodeLine{00318\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_space_ship_afb50ca13154336c25b3a8e6adc70cb17}{constrainToWindow}}(sf::RenderWindow\&\ window);}
+\DoxyCodeLine{00319\ }
+\DoxyCodeLine{00329\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_space_ship_a9f1d23c7710e9978c72be36a69101667}{rotate}}(sf::RenderWindow\&\ window);}
+\DoxyCodeLine{00330\ }
+\DoxyCodeLine{00340\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{class_space_ship_a6015b702604a632175da716cc3d12305}{isCollide}}(\mbox{\hyperlink{class_asteroid}{Asteroid}}\&\ asteroid);}
+\DoxyCodeLine{00341\ }
+\DoxyCodeLine{00351\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_space_ship_a34ba27140c5a7909eb94eafc6225bde4}{shoot}}(sf::Texture\&\ bulletTexture,\ vector<Bullet>\&\ bullets);}
+\DoxyCodeLine{00352\ \};}
+\DoxyCodeLine{00353\ }
+\DoxyCodeLine{00354\ }
+\DoxyCodeLine{00362\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_background}{Background}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{class_sprite}{Sprite}}\ \{}
+\DoxyCodeLine{00363\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00369\ \ \ \ \ \mbox{\hyperlink{class_background_a05b686e4ce0cbdb3b1fa14a93fdf98a1}{Background}}();}
+\DoxyCodeLine{00370\ }
+\DoxyCodeLine{00378\ \ \ \ \ \mbox{\hyperlink{class_background_a05b686e4ce0cbdb3b1fa14a93fdf98a1}{Background}}(sf::Texture\&\ texture);}
+\DoxyCodeLine{00379\ \};}
+
+\end{DoxyCode}

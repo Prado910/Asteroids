@@ -1,0 +1,92 @@
+\doxysection{Background Class Reference}
+\hypertarget{class_background}{}\label{class_background}\index{Background@{Background}}
+
+
+Clase que representa el fondo del juego.  
+
+
+
+
+{\ttfamily \#include $<$Game\+Objects.\+h$>$}
+
+Inheritance diagram for Background\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{class_background}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_background_a05b686e4ce0cbdb3b1fa14a93fdf98a1}{Background}} ()
+\begin{DoxyCompactList}\small\item\em Constructor por defecto. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_background_a76f6d2c40701ab54d0c746399c176563}{Background}} (sf\+::\+Texture \&texture)
+\begin{DoxyCompactList}\small\item\em Constructor que inicializa el fondo con una textura. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{class_sprite}{Sprite}}}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_sprite_a12cba3ac1868418add3c4d95ce87e615}{Sprite}} ()
+\begin{DoxyCompactList}\small\item\em Constructor por defecto. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_sprite_a92061ae72c500fbc25955fbb97e60fc4}{Sprite}} (sf\+::\+Texture \&texture)
+\begin{DoxyCompactList}\small\item\em Constructor que inicializa el sprite con una textura. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_sprite_adf1e840c7fe51abacc8a8f80c9e63c81}{draw}} (sf\+::\+Render\+Window \&window)
+\begin{DoxyCompactList}\small\item\em Dibuja el sprite en la ventana especificada. \end{DoxyCompactList}\item 
+sf\+::\+Float\+Rect \mbox{\hyperlink{class_sprite_a5ed2f5887189c71d42accf37ad07506a}{get\+Global\+Bounds}} ()
+\begin{DoxyCompactList}\small\item\em Devuelve el area de colision del sprite. \end{DoxyCompactList}\item 
+sf\+::\+Image \mbox{\hyperlink{class_sprite_a2cb5fca50edfd05dd7a685107e282682}{get\+Image}} ()
+\begin{DoxyCompactList}\small\item\em Obtiene la imagen asociada al sprite. \end{DoxyCompactList}\item 
+sf\+::\+Sprite \mbox{\hyperlink{class_sprite_a9e47332996531c6df8b91fda368ebe60}{get\+Sprite}} ()
+\begin{DoxyCompactList}\small\item\em Obtiene el objeto sprite de SFML. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Additional Inherited Members}
+\doxysubsection*{Protected Attributes inherited from \mbox{\hyperlink{class_sprite}{Sprite}}}
+\begin{DoxyCompactItemize}
+\item 
+sf\+::\+Sprite {\bfseries sprite}
+\begin{DoxyCompactList}\small\item\em Objeto que se va a renderizar. \end{DoxyCompactList}\item 
+sf\+::\+Image {\bfseries image}
+\begin{DoxyCompactList}\small\item\em Imagen asociada al sprite. \end{DoxyCompactList}\item 
+float {\bfseries height}
+\begin{DoxyCompactList}\small\item\em Altura del sprite. \end{DoxyCompactList}\item 
+float {\bfseries width}
+\begin{DoxyCompactList}\small\item\em Anchura del sprite. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Clase que representa el fondo del juego. 
+
+La clase {\ttfamily \doxylink{class_background}{Background}} hereda de {\ttfamily \doxylink{class_sprite}{Sprite}} y se utiliza para mostrar el fondo del juego utilizando una textura. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_background_a05b686e4ce0cbdb3b1fa14a93fdf98a1}\index{Background@{Background}!Background@{Background}}
+\index{Background@{Background}!Background@{Background}}
+\doxysubsubsection{\texorpdfstring{Background()}{Background()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{class_background_a05b686e4ce0cbdb3b1fa14a93fdf98a1} 
+Background\+::\+Background (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Constructor por defecto. 
+
+Inicializa un objeto {\ttfamily \doxylink{class_background}{Background}} vacio. \Hypertarget{class_background_a76f6d2c40701ab54d0c746399c176563}\index{Background@{Background}!Background@{Background}}
+\index{Background@{Background}!Background@{Background}}
+\doxysubsubsection{\texorpdfstring{Background()}{Background()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{class_background_a76f6d2c40701ab54d0c746399c176563} 
+Background\+::\+Background (\begin{DoxyParamCaption}\item[{sf\+::\+Texture \&}]{texture}{}\end{DoxyParamCaption})}
+
+
+
+Constructor que inicializa el fondo con una textura. 
+
+Este constructor establece la textura del fondo.
+
+
+\begin{DoxyParams}{Parameters}
+{\em texture} & La textura a utilizar para el fondo. \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+Asteroids/headers/Game\+Objects.\+h\item 
+Asteroids/include/Game\+Objects.\+cpp\end{DoxyCompactItemize}
